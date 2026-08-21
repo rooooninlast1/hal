@@ -1,6 +1,8 @@
 /**
  * Page Transition Module
  */
+import { gsap } from './vendor/index.js';
+
 export function initPageTransition() {
   const isReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (isReducedMotion) return;
@@ -38,8 +40,8 @@ export function initPageTransition() {
 
     e.preventDefault();
 
-    if (window.gsap) {
-      window.gsap.fromTo(panel, 
+    if (gsap) {
+      gsap.fromTo(panel,
         { y: '100%' }, 
         { 
           y: '0%', 
