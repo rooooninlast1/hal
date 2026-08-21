@@ -1,10 +1,11 @@
 /**
  * Transition 3: Vertical Blinds (Horizontal Dual Expansion)
  */
-export function init(stageEl = document.getElementById('stage')) {
-  if (!stageEl || !window.gsap || !window.ScrollTrigger) return { destroy: () => {} };
+import { gsap, ScrollTrigger } from '../vendor/index.js';
 
-  const { gsap, ScrollTrigger } = window;
+export function init(stageEl = document.getElementById('stage')) {
+  if (!stageEl || !gsap || !ScrollTrigger) return { destroy: () => {} };
+
   const layers = stageEl.querySelectorAll('.layer');
   const texts = stageEl.querySelectorAll('.txt');
   const progressFills = stageEl.querySelectorAll('.progress-bar .fill');

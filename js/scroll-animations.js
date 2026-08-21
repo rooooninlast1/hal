@@ -1,11 +1,11 @@
 /**
  * Scroll Animations Module
  */
+import { gsap, ScrollTrigger } from './vendor/index.js';
+
 export function initScrollAnimations() {
   const isReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (isReducedMotion || !window.gsap || !window.ScrollTrigger) return;
-
-  const { gsap, ScrollTrigger } = window;
+  if (isReducedMotion || !gsap || !ScrollTrigger) return;
 
   // Animate fade-up elements
   const fadeUpElements = gsap.utils.toArray('.anim-fade-up');
