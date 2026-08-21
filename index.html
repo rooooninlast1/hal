@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nova — Independent Creative Agency & Design Laboratory</title>
+  <meta name="description" content="Nova is a multidisciplinary creative agency specializing in brand identity, digital design, architectural monograph, and experimental typography.">
+  
+  <!-- CSS Design System -->
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/typography.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/light-theme.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- Page Transition Overlay -->
+  <div class="page-transition">
+    <div class="page-transition__panel"></div>
+  </div>
+
+  <!-- Site Navigation -->
+  <header class="site-nav">
+    <div class="container site-nav__inner">
+      <a href="index.html" class="site-nav__logo" data-transition>Nova.</a>
+      <nav class="site-nav__links">
+        <a href="work.html" class="site-nav__link" data-transition>Work</a>
+        <a href="services.html" class="site-nav__link" data-transition>Services</a>
+        <a href="about.html" class="site-nav__link" data-transition>About</a>
+        <a href="contact.html" class="site-nav__link" data-transition>Contact</a>
+      </nav>
+      <button class="site-nav__hamburger" aria-label="Toggle Navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu">
+    <nav class="mobile-menu__links">
+      <a href="index.html" class="mobile-menu__link" data-transition>Home</a>
+      <a href="work.html" class="mobile-menu__link" data-transition>Work</a>
+      <a href="services.html" class="mobile-menu__link" data-transition>Services</a>
+      <a href="about.html" class="mobile-menu__link" data-transition>About</a>
+      <a href="contact.html" class="mobile-menu__link" data-transition>Contact</a>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero container">
+      <div class="hero__content anim-fade-up">
+        <span class="text-label">Creative Agency & Design Laboratory</span>
+        <h1 class="text-display" style="margin-top: 1rem;">We craft experiences that move people.</h1>
+        <p class="text-body-lg hero__subtitle">
+          Nova partners with ambitious brands worldwide to build enduring identities, high-impact digital ecosystems, and immersive spatial experiences.
+        </p>
+        <div class="flex gap-sm" style="margin-top: 2.5rem;">
+          <a href="work.html" class="btn btn--filled" data-transition>Explore Selected Work</a>
+          <a href="contact.html" class="btn" data-transition>Get In Touch</a>
+        </div>
+        <div class="scroll-indicator">
+          <span>Scroll to explore</span>
+          <div class="scroll-indicator__line"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="section container">
+      <div class="flex justify-between items-end anim-fade-up" style="margin-bottom: var(--space-lg); border-bottom: 1px solid var(--color-border); padding-bottom: var(--space-sm);">
+        <div>
+          <span class="text-label">Portfolio</span>
+          <h2 style="margin-top: 0.25rem;">Selected Works</h2>
+        </div>
+        <a href="work.html" class="site-nav__link" data-transition>View All Projects &rarr;</a>
+      </div>
+
+      <div class="grid grid--2 grid--gap-lg" data-stagger>
+        <!-- Project 1: Lumière -->
+        <a href="project-1.html" class="card" data-transition>
+          <div class="card__image-wrap">
+            <img src="img/thumb-1.webp" alt="Lumière Brand Identity" class="card__image" loading="lazy">
+            <div class="card__overlay">
+              <span class="card__overlay-text">View Case Study &rarr;</span>
+            </div>
+          </div>
+          <div class="card__content">
+            <h3 class="card__title">Lumière</h3>
+            <span class="card__category">Branding / Identity</span>
+          </div>
+        </a>
+
+        <!-- Project 2: Pulse -->
+        <a href="project-2.html" class="card" data-transition>
+          <div class="card__image-wrap">
+            <img src="img/thumb-2.webp" alt="Pulse Digital Ecosystem" class="card__image" loading="lazy">
+            <div class="card__overlay">
+              <span class="card__overlay-text">View Case Study &rarr;</span>
+            </div>
+          </div>
+          <div class="card__content">
+            <h3 class="card__title">Pulse</h3>
+            <span class="card__category">Digital / UI/UX</span>
+          </div>
+        </a>
+
+        <!-- Project 3: Atelier -->
+        <a href="project-3.html" class="card" data-transition>
+          <div class="card__image-wrap">
+            <img src="img/thumb-3.webp" alt="Atelier Architecture & Monograph" class="card__image" loading="lazy">
+            <div class="card__overlay">
+              <span class="card__overlay-text">View Case Study &rarr;</span>
+            </div>
+          </div>
+          <div class="card__content">
+            <h3 class="card__title">Atelier</h3>
+            <span class="card__category">Architecture / Spatial</span>
+          </div>
+        </a>
+
+        <!-- Project 4: Forma -->
+        <a href="project-4.html" class="card" data-transition>
+          <div class="card__image-wrap">
+            <img src="img/thumb-4.webp" alt="Forma Typography & Exhibition" class="card__image" loading="lazy">
+            <div class="card__overlay">
+              <span class="card__overlay-text">View Case Study &rarr;</span>
+            </div>
+          </div>
+          <div class="card__content">
+            <h3 class="card__title">Forma</h3>
+            <span class="card__category">Typography / Editorial</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- About Snippet Section -->
+    <section class="section section--lg container">
+      <div class="split">
+        <div class="anim-fade-up">
+          <span class="text-label">Our Philosophy</span>
+          <h2 style="margin: 0.5rem 0 1.5rem;">Design is the language of cultural transformation.</h2>
+          <p class="text-body-lg text-muted" style="margin-bottom: 1.5rem;">
+            Founded on the belief that meaningful design emerges at the intersection of rigorous research, artistic intuition, and technological precision, Nova operates as a collaborative laboratory.
+          </p>
+          <p class="text-muted" style="margin-bottom: 2rem;">
+            We do not follow fleeting trends. We build systems, platforms, and narratives that stand the test of time, elevating brands into cultural touchstones.
+          </p>
+          <a href="about.html" class="btn" data-transition>Discover Our Agency &rarr;</a>
+        </div>
+        <div class="anim-scale-up">
+          <div style="border-radius: var(--radius-md); overflow: hidden; background: #e0e0e0;">
+            <img src="img/about.webp" alt="Nova Studio Philosophy" style="width: 100%; height: 100%; object-fit: cover;" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Banner Section -->
+    <section class="section container">
+      <div class="cta-banner anim-fade-up">
+        <span class="text-label" style="color: rgba(255,255,255,0.7);">Start A Collaboration</span>
+        <h2 class="cta-banner__title">Let’s build something extraordinary together.</h2>
+        <p class="cta-banner__text">
+          Whether launching a transformative new brand or re-imagining a digital flagship, we are always eager to collaborate with visionary leaders.
+        </p>
+        <a href="contact.html" class="btn btn--filled" data-transition>Initiate Project</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__inner">
+        <div>
+          <div class="site-footer__brand-title">Nova.</div>
+          <p class="site-footer__brand-tagline">
+            Independent creative agency & design laboratory. Shaping culture through brand, digital, and space.
+          </p>
+        </div>
+        <div>
+          <h4 class="site-footer__heading">Navigation</h4>
+          <div class="site-footer__links">
+            <a href="index.html" class="site-footer__link" data-transition>Home</a>
+            <a href="work.html" class="site-footer__link" data-transition>Work</a>
+            <a href="services.html" class="site-footer__link" data-transition>Services</a>
+            <a href="about.html" class="site-footer__link" data-transition>About</a>
+            <a href="contact.html" class="site-footer__link" data-transition>Contact</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="site-footer__heading">Projects</h4>
+          <div class="site-footer__links">
+            <a href="project-1.html" class="site-footer__link" data-transition>Lumière</a>
+            <a href="project-2.html" class="site-footer__link" data-transition>Pulse</a>
+            <a href="project-3.html" class="site-footer__link" data-transition>Atelier</a>
+            <a href="project-4.html" class="site-footer__link" data-transition>Forma</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="site-footer__heading">Connect</h4>
+          <div class="site-footer__links">
+            <a href="mailto:hello@nova.studio" class="site-footer__link">hello@nova.studio</a>
+            <a href="https://instagram.com" target="_blank" rel="noopener" class="site-footer__link">Instagram</a>
+            <a href="https://twitter.com" target="_blank" rel="noopener" class="site-footer__link">Twitter / X</a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener" class="site-footer__link">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <span>&copy; 2026 Nova Creative Agency. All rights reserved.</span>
+        <span>Designed with precision & craftsmanship.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/vendor/gsap.min.js"></script>
+  <script src="js/vendor/ScrollTrigger.min.js"></script>
+  <script src="js/vendor/lenis.min.js"></script>
+  <script type="module">
+    import { initPage } from './js/main.js';
+    import { initScrollAnimations } from './js/scroll-animations.js';
+    initPage();
+    initScrollAnimations();
+  </script>
+</body>
+</html>

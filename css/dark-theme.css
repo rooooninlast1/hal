@@ -1,0 +1,26 @@
+/* Dark Theme Specific Overrides */
+[data-theme="dark"] body {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+[data-theme="dark"] .form-input,
+[data-theme="dark"] .form-textarea {
+  background-color: #111111;
+  border-color: rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+}
+
+[data-theme="dark"] .form-input:focus,
+[data-theme="dark"] .form-textarea:focus {
+  border-color: #ffffff;
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.15);
+}
+
+[data-theme="dark"] .service-card:hover {
+  border-top-color: #ffffff;
+}
+
+[data-theme="dark"] .card__image-wrap {
+  background-color: #1a1a1a;
+}

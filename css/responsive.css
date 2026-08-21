@@ -1,0 +1,68 @@
+/* Responsive Overrides */
+
+@media (max-width: 1024px) {
+  .site-footer__inner {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-md);
+  }
+  
+  .service-card {
+    grid-template-columns: 60px 1fr;
+  }
+  
+  .service-card__desc {
+    grid-column: 1 / -1;
+  }
+  
+  .project-details__grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+  }
+  
+  .process {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 599px) {
+  .site-nav__links {
+    display: none;
+  }
+  
+  .site-nav__hamburger {
+    display: block;
+  }
+  
+  .site-footer__inner {
+    grid-template-columns: 1fr;
+    gap: var(--space-md);
+  }
+  
+  .site-footer__bottom {
+    flex-direction: column;
+    gap: var(--space-xs);
+    text-align: center;
+  }
+  
+  .process {
+    grid-template-columns: 1fr;
+  }
+  
+  .stats {
+    grid-template-columns: 1fr;
+    gap: var(--space-sm);
+  }
+  
+  .project-intro__meta-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-sm);
+  }
+  
+  .progress-bar .segment {
+    width: 32px;
+  }
+}

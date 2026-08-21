@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lumière — Case Study / Nova Creative Agency</title>
+  <meta name="description" content="Brand identity, luxury packaging, and retail architecture for Swiss haute horlogerie maison Lumière.">
+  
+  <!-- CSS Design System -->
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/typography.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/dark-theme.css">
+  <link rel="stylesheet" href="css/transitions.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- Page Transition Overlay -->
+  <div class="page-transition">
+    <div class="page-transition__panel"></div>
+  </div>
+
+  <!-- Site Navigation -->
+  <header class="site-nav">
+    <div class="container site-nav__inner">
+      <a href="index.html" class="site-nav__logo" data-transition>Nova.</a>
+      <nav class="site-nav__links">
+        <a href="work.html" class="site-nav__link is-active" data-transition>Work</a>
+        <a href="services.html" class="site-nav__link" data-transition>Services</a>
+        <a href="about.html" class="site-nav__link" data-transition>About</a>
+        <a href="contact.html" class="site-nav__link" data-transition>Contact</a>
+      </nav>
+      <button class="site-nav__hamburger" aria-label="Toggle Navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu">
+    <nav class="mobile-menu__links">
+      <a href="index.html" class="mobile-menu__link" data-transition>Home</a>
+      <a href="work.html" class="mobile-menu__link is-active" data-transition>Work</a>
+      <a href="services.html" class="mobile-menu__link" data-transition>Services</a>
+      <a href="about.html" class="mobile-menu__link" data-transition>About</a>
+      <a href="contact.html" class="mobile-menu__link" data-transition>Contact</a>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <!-- Project Intro Section -->
+    <section class="project-intro container">
+      <div class="project-intro__header anim-fade-up">
+        <span class="text-label" style="color: rgba(255,255,255,0.7);">Case Study / 01</span>
+        <h1 class="project-intro__title">Lumière</h1>
+        <p class="text-body-lg" style="color: rgba(255,255,255,0.85); max-width: 800px;">
+          A comprehensive brand transformation for Swiss luxury watchmaker Lumière, fusing centuries-old horological heritage with uncompromising modern minimalism.
+        </p>
+      </div>
+
+      <div class="project-intro__meta-grid anim-fade-up">
+        <div class="project-intro__meta-item">
+          <span class="text-label">Client</span>
+          <span style="font-weight: 500; margin-top: 0.25rem;">Lumière Haute Horlogerie</span>
+        </div>
+        <div class="project-intro__meta-item">
+          <span class="text-label">Services</span>
+          <span style="font-weight: 500; margin-top: 0.25rem;">Brand Identity, Packaging, Spatial</span>
+        </div>
+        <div class="project-intro__meta-item">
+          <span class="text-label">Year</span>
+          <span style="font-weight: 500; margin-top: 0.25rem;">2024</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scroll Transition Stage: Horizontal Blinds -->
+    <section class="stage" id="stage">
+      <div class="stage-wrap">
+        <div class="layers">
+          <!-- Layer 1 -->
+          <div class="layer">
+            <svg viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+              <image href="img/project-1-1.webp" width="1920" height="1080"></image>
+            </svg>
+          </div>
+          <!-- Layer 2 -->
+          <div class="layer">
+            <svg viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+              <image href="img/project-1-2.webp" width="1920" height="1080"></image>
+            </svg>
+          </div>
+          <!-- Layer 3 -->
+          <div class="layer">
+            <svg viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+              <image href="img/project-1-3.webp" width="1920" height="1080"></image>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Text Overlays -->
+        <div class="texts">
+          <div class="txt">
+            <span class="text-label">Part 01 / Identity</span>
+            <h2>Precision & Core Geometry</h2>
+            <p>A rigorous typographic architecture calibrated with mathematical proportion, celebrating watchmaking precision.</p>
+          </div>
+          <div class="txt">
+            <span class="text-label">Part 02 / Materiality</span>
+            <h2>Tactile Unboxing Ritual</h2>
+            <p>Hand-crafted cases featuring debossed micro-foil finishes, charcoal textured stock, and precision magnetic latches.</p>
+          </div>
+          <div class="txt">
+            <span class="text-label">Part 03 / Environment</span>
+            <h2>Kinetic Retail Sanctuary</h2>
+            <p>Translating mechanical watch movements into dynamic acoustic louvers within Geneva’s flagship boutique.</p>
+          </div>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="progress-bar">
+          <div class="segment"><div class="fill"></div></div>
+          <div class="segment"><div class="fill"></div></div>
+          <div class="segment"><div class="fill"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project Details Section -->
+    <section class="project-details container">
+      <div class="project-details__grid">
+        <div class="project-details__sidebar anim-fade-up">
+          <div>
+            <span class="text-label">Deliverables</span>
+            <ul class="text-body-sm text-muted" style="margin-top: 0.5rem; line-height: 1.8;">
+              <li>Brand Strategy & Positioning</li>
+              <li>Bespoke Display Typography</li>
+              <li>Luxury Unboxing Architecture</li>
+              <li>Global Brand Guidelines</li>
+              <li>Flagship Boutique Concept</li>
+            </ul>
+          </div>
+          <div style="margin-top: 1.5rem;">
+            <span class="text-label">Recognition</span>
+            <p class="text-body-sm text-muted" style="margin-top: 0.5rem;">
+              Red Dot Best of the Best 2024<br>
+              D&amp;AD Graphite Pencil (Luxury Branding)
+            </p>
+          </div>
+        </div>
+
+        <div class="project-details__body anim-fade-up">
+          <p>
+            <strong>The Challenge:</strong> Lumière possessed over a century of Swiss watchmaking mastery but suffered from an outdated, fragmented visual expression that failed to resonate with a new generation of luxury connoisseurs. Our objective was to distill their profound heritage into an uncompromisingly modern aesthetic.
+          </p>
+          <p>
+            <strong>Our Approach:</strong> Drawing direct inspiration from the mechanical architecture of tourbillon escapements, we engineered a custom geometric display serif and a monochrome identity system grounded in matte carbon, warm platinum, and optical whites.
+          </p>
+          <p>
+            <strong>The Result:</strong> The new identity launched alongside the maison’s flagship Geneva boutique, resulting in a 140% increase in collector inquiries and establishing Lumière as one of the most culturally relevant independent watchmakers of our time.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Next Project Link -->
+    <a href="project-2.html" class="next-project container" data-transition>
+      <div class="next-project__label">Next Case Study</div>
+      <h2 class="next-project__title">Pulse &rarr;</h2>
+    </a>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__inner">
+        <div>
+          <div class="site-footer__brand-title">Nova.</div>
+          <p class="site-footer__brand-tagline">
+            Independent creative agency & design laboratory. Shaping culture through brand, digital, and space.
+          </p>
+        </div>
+        <div>
+          <h4 class="site-footer__heading">Navigation</h4>
+          <div class="site-footer__links">
+            <a href="index.html" class="site-footer__link" data-transition>Home</a>
+            <a href="work.html" class="site-footer__link" data-transition>Work</a>
+            <a href="services.html" class="site-footer__link" data-transition>Services</a>
+            <a href="about.html" class="site-footer__link" data-transition>About</a>
+            <a href="contact.html" class="site-footer__link" data-transition>Contact</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="site-footer__heading">Projects</h4>
+          <div class="site-footer__links">
+            <a href="project-1.html" class="site-footer__link" data-transition>Lumière</a>
+            <a href="project-2.html" class="site-footer__link" data-transition>Pulse</a>
+            <a href="project-3.html" class="site-footer__link" data-transition>Atelier</a>
+            <a href="project-4.html" class="site-footer__link" data-transition>Forma</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="site-footer__heading">Connect</h4>
+          <div class="site-footer__links">
+            <a href="mailto:hello@nova.studio" class="site-footer__link">hello@nova.studio</a>
+            <a href="https://instagram.com" target="_blank" rel="noopener" class="site-footer__link">Instagram</a>
+            <a href="https://twitter.com" target="_blank" rel="noopener" class="site-footer__link">Twitter / X</a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener" class="site-footer__link">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <span>&copy; 2026 Nova Creative Agency. All rights reserved.</span>
+        <span>Designed with precision & craftsmanship.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/vendor/gsap.min.js"></script>
+  <script src="js/vendor/ScrollTrigger.min.js"></script>
+  <script src="js/vendor/lenis.min.js"></script>
+  <script type="module">
+    import { initPage } from './js/main.js';
+    import { initScrollAnimations } from './js/scroll-animations.js';
+    import { init as initTransition } from './js/transitions/horizontal-blinds.js';
+
+    initPage();
+    initScrollAnimations();
+    initTransition(document.getElementById('stage'));
+  </script>
+</body>
+</html>

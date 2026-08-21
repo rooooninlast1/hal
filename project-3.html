@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Atelier — Case Study / Nova Creative Agency</title>
+  <meta name="description" content="Spatial identity, architectural monograph, and material curation for Atelier Architects.">
+  
+  <!-- CSS Design System -->
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/typography.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/dark-theme.css">
+  <link rel="stylesheet" href="css/transitions.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- Page Transition Overlay -->
+  <div class="page-transition">
+    <div class="page-transition__panel"></div>
+  </div>
+
+  <!-- Site Navigation -->
+  <header class="site-nav">
+    <div class="container site-nav__inner">
+      <a href="index.html" class="site-nav__logo" data-transition>Nova.</a>
+      <nav class="site-nav__links">
+        <a href="work.html" class="site-nav__link is-active" data-transition>Work</a>
+        <a href="services.html" class="site-nav__link" data-transition>Services</a>
+        <a href="about.html" class="site-nav__link" data-transition>About</a>
+        <a href="contact.html" class="site-nav__link" data-transition>Contact</a>
+      </nav>
+      <button class="site-nav__hamburger" aria-label="Toggle Navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu">
+    <nav class="mobile-menu__links">
+      <a href="index.html" class="mobile-menu__link" data-transition>Home</a>
+      <a href="work.html" class="mobile-menu__link is-active" data-transition>Work</a>
+      <a href="services.html" class="mobile-menu__link" data-transition>Services</a>
+      <a href="about.html" class="mobile-menu__link" data-transition>About</a>
+      <a href="contact.html" class="mobile-menu__link" data-transition>Contact</a>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <!-- Project Intro Section -->
+    <section class="project-intro container">
+      <div class="project-intro__header anim-fade-up">
+        <span class="text-label" style="color: rgba(255,255,255,0.7);">Case Study / 03</span>
+        <h1 class="project-intro__title">Atelier</h1>
+        <p class="text-body-lg" style="color: rgba(255,255,255,0.85); max-width: 800px;">
+          An architectural monograph, material study, and spatial branding identity created for international architecture collective Atelier Architects.
+        </p>
+      </div>
+
+      <div class="project-intro__meta-grid anim-fade-up">
+        <div class="project-intro__meta-item">
+          <span class="text-label">Client</span>
+          <span style="font-weight: 500; margin-top: 0.25rem;">Atelier Architects</span>
+        </div>
+        <div class="project-intro__meta-item">
+          <span class="text-label">Services</span>
+          <span style="font-weight: 500; margin-top: 0.25rem;">Monograph Design, Spatial Identity, Curation</span>
+        </div>
+        <div class="project-intro__meta-item">
+          <span class="text-label">Year</span>
+          <span style="font-weight: 500; margin-top: 0.25rem;">2024</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scroll Transition Stage: Vertical Blinds -->
+    <section class="stage" id="stage">
+      <div class="stage-wrap">
+        <div class="layers">
+          <!-- Layer 1 -->
+          <div class="layer">
+            <svg viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+              <image href="img/project-3-1.webp" width="1920" height="1080"></image>
+            </svg>
+          </div>
+          <!-- Layer 2 -->
+          <div class="layer">
+            <svg viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+              <image href="img/project-3-2.webp" width="1920" height="1080"></image>
+            </svg>
+          </div>
+          <!-- Layer 3 -->
+          <div class="layer">
+            <svg viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+              <image href="img/project-3-3.webp" width="1920" height="1080"></image>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Text Overlays -->
+        <div class="texts">
+          <div class="txt">
+            <span class="text-label">Part 01 / Materiality</span>
+            <h2>Concrete &amp; Timber</h2>
+            <p>An honest architectural dialogue between brutalist raw cast concrete and tactile cedarwood textures.</p>
+          </div>
+          <div class="txt">
+            <span class="text-label">Part 02 / Choreography</span>
+            <h2>Natural Light Study</h2>
+            <p>Calculated daylight apertures designed to sculpt interior shadows throughout changing seasons.</p>
+          </div>
+          <div class="txt">
+            <span class="text-label">Part 03 / Sanctuary</span>
+            <h2>Curated Living Spaces</h2>
+            <p>Minimalist interior environments prioritizing acoustic quietude, natural ventilation, and human connection.</p>
+          </div>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="progress-bar">
+          <div class="segment"><div class="fill"></div></div>
+          <div class="segment"><div class="fill"></div></div>
+          <div class="segment"><div class="fill"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project Details Section -->
+    <section class="project-details container">
+      <div class="project-details__grid">
+        <div class="project-details__sidebar anim-fade-up">
+          <div>
+            <span class="text-label">Deliverables</span>
+            <ul class="text-body-sm text-muted" style="margin-top: 0.5rem; line-height: 1.8;">
+              <li>320-Page Hardcover Monograph</li>
+              <li>Architectural Photography Direction</li>
+              <li>Wayfinding &amp; Spatial Signage</li>
+              <li>Digital Archive &amp; Web Platform</li>
+              <li>Exhibition Curation &amp; Scenography</li>
+            </ul>
+          </div>
+          <div style="margin-top: 1.5rem;">
+            <span class="text-label">Recognition</span>
+            <p class="text-body-sm text-muted" style="margin-top: 0.5rem;">
+              Tokyo TDC Annual Book Award<br>
+              German Design Award Gold
+            </p>
+          </div>
+        </div>
+
+        <div class="project-details__body anim-fade-up">
+          <p>
+            <strong>The Challenge:</strong> Atelier needed a holistic brand identity and monograph publication that captured the tactile gravitas of their physical architectural projects without slipping into conventional portfolio clichés.
+          </p>
+          <p>
+            <strong>Our Approach:</strong> We bound the monograph in raw Japanese bookcloth, utilizing triple-black duotone printing on uncoated Fedrigoni paper to mirror the depth of raw concrete shadows. The accompanying digital experience mirrors this editorial pacing.
+          </p>
+          <p>
+            <strong>The Result:</strong> The publication sold out its initial print run in three weeks, winning international acclaim and establishing Atelier as a premier voice in sustainable contemporary architecture.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Next Project Link -->
+    <a href="project-4.html" class="next-project container" data-transition>
+      <div class="next-project__label">Next Case Study</div>
+      <h2 class="next-project__title">Forma &rarr;</h2>
+    </a>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__inner">
+        <div>
+          <div class="site-footer__brand-title">Nova.</div>
+          <p class="site-footer__brand-tagline">
+            Independent creative agency & design laboratory. Shaping culture through brand, digital, and space.
+          </p>
+        </div>
+        <div>
+          <h4 class="site-footer__heading">Navigation</h4>
+          <div class="site-footer__links">
+            <a href="index.html" class="site-footer__link" data-transition>Home</a>
+            <a href="work.html" class="site-footer__link" data-transition>Work</a>
+            <a href="services.html" class="site-footer__link" data-transition>Services</a>
+            <a href="about.html" class="site-footer__link" data-transition>About</a>
+            <a href="contact.html" class="site-footer__link" data-transition>Contact</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="site-footer__heading">Projects</h4>
+          <div class="site-footer__links">
+            <a href="project-1.html" class="site-footer__link" data-transition>Lumière</a>
+            <a href="project-2.html" class="site-footer__link" data-transition>Pulse</a>
+            <a href="project-3.html" class="site-footer__link" data-transition>Atelier</a>
+            <a href="project-4.html" class="site-footer__link" data-transition>Forma</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="site-footer__heading">Connect</h4>
+          <div class="site-footer__links">
+            <a href="mailto:hello@nova.studio" class="site-footer__link">hello@nova.studio</a>
+            <a href="https://instagram.com" target="_blank" rel="noopener" class="site-footer__link">Instagram</a>
+            <a href="https://twitter.com" target="_blank" rel="noopener" class="site-footer__link">Twitter / X</a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener" class="site-footer__link">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <span>&copy; 2026 Nova Creative Agency. All rights reserved.</span>
+        <span>Designed with precision & craftsmanship.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/vendor/gsap.min.js"></script>
+  <script src="js/vendor/ScrollTrigger.min.js"></script>
+  <script src="js/vendor/lenis.min.js"></script>
+  <script type="module">
+    import { initPage } from './js/main.js';
+    import { initScrollAnimations } from './js/scroll-animations.js';
+    import { init as initTransition } from './js/transitions/vertical-blinds.js';
+
+    initPage();
+    initScrollAnimations();
+    initTransition(document.getElementById('stage'));
+  </script>
+</body>
+</html>

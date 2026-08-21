@@ -1,0 +1,5 @@
+/* Light Theme Specific Styles */
+[data-theme="light"] body {
+  background-color: #fafafa;
+  color: #1a1a1a;
+}

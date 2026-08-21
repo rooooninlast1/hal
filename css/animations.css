@@ -1,0 +1,74 @@
+/* GSAP Scroll Reveal Initial States */
+
+.anim-fade-up {
+  opacity: 0;
+  transform: translateY(40px);
+  will-change: opacity, transform;
+}
+
+.anim-fade-in {
+  opacity: 0;
+  will-change: opacity;
+}
+
+.anim-scale-up {
+  opacity: 0;
+  transform: scale(0.95);
+  will-change: opacity, transform;
+}
+
+.anim-clip-up {
+  clip-path: inset(100% 0 0 0);
+  will-change: clip-path;
+}
+
+.anim-line-grow {
+  transform: scaleX(0);
+  transform-origin: left;
+  will-change: transform;
+}
+
+/* Reduced Motion Override */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  
+  .anim-fade-up,
+  .anim-fade-in,
+  .anim-scale-up {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  
+  .anim-clip-up {
+    clip-path: none !important;
+  }
+  
+  .anim-line-grow {
+    transform: scaleX(1) !important;
+  }
+
+  .stage {
+    height: auto !important;
+  }
+
+  .stage-wrap {
+    position: relative !important;
+    height: auto !important;
+  }
+
+  .layer {
+    position: relative !important;
+    height: 70vh !important;
+    margin-bottom: var(--space-lg);
+  }
+
+  .txt {
+    position: relative !important;
+    opacity: 1 !important;
+  }
+}

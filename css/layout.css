@@ -1,0 +1,179 @@
+/* Layout & Grid System */
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--container-padding);
+  padding-right: var(--container-padding);
+}
+
+.container--wide {
+  max-width: var(--container-wide-max);
+}
+
+.container--narrow {
+  max-width: var(--container-narrow-max);
+}
+
+/* Section Spacing */
+.section {
+  padding-top: clamp(4rem, 10vw, var(--space-xl));
+  padding-bottom: clamp(4rem, 10vw, var(--space-xl));
+  position: relative;
+}
+
+.section--sm {
+  padding-top: clamp(2.5rem, 6vw, var(--space-lg));
+  padding-bottom: clamp(2.5rem, 6vw, var(--space-lg));
+}
+
+.section--lg {
+  padding-top: clamp(6rem, 14vw, var(--space-2xl));
+  padding-bottom: clamp(6rem, 14vw, var(--space-2xl));
+}
+
+/* Grids */
+.grid {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.grid--2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.grid--3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.grid--4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.grid--gap-sm {
+  gap: var(--space-sm);
+}
+
+.grid--gap-lg {
+  gap: var(--space-lg);
+}
+
+/* Split Layout */
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(2rem, 5vw, var(--space-lg));
+  align-items: center;
+}
+
+.split--start {
+  align-items: start;
+}
+
+.split--reverse {
+  direction: rtl;
+}
+
+.split--reverse > * {
+  direction: ltr;
+}
+
+/* Flex Utilities */
+.flex {
+  display: flex;
+}
+
+.flex-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.items-start {
+  align-items: flex-start;
+}
+
+.items-end {
+  align-items: flex-end;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.justify-end {
+  justify-content: flex-end;
+}
+
+.gap-xs { gap: var(--space-xs); }
+.gap-sm { gap: var(--space-sm); }
+.gap-md { gap: var(--space-md); }
+.gap-lg { gap: var(--space-lg); }
+
+/* Hero Layouts */
+.hero {
+  min-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-top: calc(var(--nav-height) + var(--space-md));
+  padding-bottom: var(--space-lg);
+  position: relative;
+}
+
+.hero--half {
+  min-height: 55vh;
+  padding-top: calc(var(--nav-height) + var(--space-lg));
+  padding-bottom: var(--space-md);
+}
+
+.hero__content {
+  max-width: 900px;
+}
+
+.hero__subtitle {
+  margin-top: var(--space-md);
+  max-width: 650px;
+  color: var(--color-text-muted);
+}
+
+/* Responsive Grid Breakpoints */
+@media (max-width: 1024px) {
+  .grid--4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .grid--3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .split {
+    gap: var(--space-md);
+  }
+}
+
+@media (max-width: 599px) {
+  .grid--4,
+  .grid--3,
+  .grid--2 {
+    grid-template-columns: 1fr;
+  }
+  
+  .split {
+    grid-template-columns: 1fr;
+    gap: var(--space-md);
+  }
+  
+  .hero {
+    min-height: 75vh;
+  }
+}

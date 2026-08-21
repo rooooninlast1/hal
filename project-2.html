@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pulse — Case Study / Nova Creative Agency</title>
+  <meta name="description" content="Digital ecosystem, UI/UX architecture, and real-time telemetry dashboard for Pulse Technologies.">
+  
+  <!-- CSS Design System -->
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/typography.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/dark-theme.css">
+  <link rel="stylesheet" href="css/transitions.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- Page Transition Overlay -->
+  <div class="page-transition">
+    <div class="page-transition__panel"></div>
+  </div>
+
+  <!-- Site Navigation -->
+  <header class="site-nav">
+    <div class="container site-nav__inner">
+      <a href="index.html" class="site-nav__logo" data-transition>Nova.</a>
+      <nav class="site-nav__links">
+        <a href="work.html" class="site-nav__link is-active" data-transition>Work</a>
+        <a href="services.html" class="site-nav__link" data-transition>Services</a>
+        <a href="about.html" class="site-nav__link" data-transition>About</a>
+        <a href="contact.html" class="site-nav__link" data-transition>Contact</a>
+      </nav>
+      <button class="site-nav__hamburger" aria-label="Toggle Navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu">
+    <nav class="mobile-menu__links">
+      <a href="index.html" class="mobile-menu__link" data-transition>Home</a>
+      <a href="work.html" class="mobile-menu__link is-active" data-transition>Work</a>
+      <a href="services.html" class="mobile-menu__link" data-transition>Services</a>
+      <a href="about.html" class="mobile-menu__link" data-transition>About</a>
+      <a href="contact.html" class="mobile-menu__link" data-transition>Contact</a>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <!-- Project Intro Section -->
+    <section class="project-intro container">
+      <div class="project-intro__header anim-fade-up">
+        <span class="text-label" style="color: rgba(255,255,255,0.7);">Case Study / 02</span>
+        <h1 class="project-intro__title">Pulse</h1>
+        <p class="text-body-lg" style="color: rgba(255,255,255,0.85); max-width: 800px;">
+          An enterprise telemetry platform and mobile interface designed to synthesize complex real-time industrial data into actionable, elegant visual insights.
+        </p>
+      </div>
+
+      <div class="project-intro__meta-grid anim-fade-up">
+        <div class="project-intro__meta-item">
+          <span class="text-label">Client</span>
+          <span style="font-weight: 500; margin-top: 0.25rem;">Pulse Technologies Inc.</span>
+        </div>
+        <div class="project-intro__meta-item">
+          <span class="text-label">Services</span>
+          <span style="font-weight: 500; margin-top: 0.25rem;">Product Strategy, UI/UX, Design System</span>
+        </div>
+        <div class="project-intro__meta-item">
+          <span class="text-label">Year</span>
+          <span style="font-weight: 500; margin-top: 0.25rem;">2024</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scroll Transition Stage: Random Grid -->
+    <section class="stage" id="stage">
+      <div class="stage-wrap">
+        <div class="layers">
+          <!-- Layer 1 -->
+          <div class="layer">
+            <svg viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+              <image href="img/project-2-1.webp" width="1920" height="1080"></image>
+            </svg>
+          </div>
+          <!-- Layer 2 -->
+          <div class="layer">
+            <svg viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+              <image href="img/project-2-2.webp" width="1920" height="1080"></image>
+            </svg>
+          </div>
+          <!-- Layer 3 -->
+          <div class="layer">
+            <svg viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+              <image href="img/project-2-3.webp" width="1920" height="1080"></image>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Text Overlays -->
+        <div class="texts">
+          <div class="txt">
+            <span class="text-label">Part 01 / Architecture</span>
+            <h2>Modular Design System</h2>
+            <p>An atomic component library engineered for high density, sub-millisecond responsiveness, and cross-platform synergy.</p>
+          </div>
+          <div class="txt">
+            <span class="text-label">Part 02 / Interaction</span>
+            <h2>Tactile Mobile Workflows</h2>
+            <p>Intuitive gesture models and intelligent notification triaging tailored for mission-critical operations.</p>
+          </div>
+          <div class="txt">
+            <span class="text-label">Part 03 / Visualization</span>
+            <h2>Real-Time Telemetry</h2>
+            <p>GPU-accelerated stream graphs and multi-variable analytics rendering millions of datapoints without friction.</p>
+          </div>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="progress-bar">
+          <div class="segment"><div class="fill"></div></div>
+          <div class="segment"><div class="fill"></div></div>
+          <div class="segment"><div class="fill"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project Details Section -->
+    <section class="project-details container">
+      <div class="project-details__grid">
+        <div class="project-details__sidebar anim-fade-up">
+          <div>
+            <span class="text-label">Deliverables</span>
+            <ul class="text-body-sm text-muted" style="margin-top: 0.5rem; line-height: 1.8;">
+              <li>Design System Architecture</li>
+              <li>Web &amp; Native Mobile App (iOS / Android)</li>
+              <li>Interactive Data Visualization Engine</li>
+              <li>Micro-Interactions &amp; Motion Design</li>
+              <li>Design Tokens &amp; Developer Tooling</li>
+            </ul>
+          </div>
+          <div style="margin-top: 1.5rem;">
+            <span class="text-label">Recognition</span>
+            <p class="text-body-sm text-muted" style="margin-top: 0.5rem;">
+              Awwwards Site of the Month<br>
+              FWA of the Day (Digital Product)
+            </p>
+          </div>
+        </div>
+
+        <div class="project-details__body anim-fade-up">
+          <p>
+            <strong>The Challenge:</strong> Modern energy networks generate petabytes of real-time sensor metrics every minute. Pulse needed a platform interface that eliminated cognitive overload while empowering technical operators to diagnose anomalies in seconds.
+          </p>
+          <p>
+            <strong>Our Approach:</strong> We conducted extensive ethnographic studies with operations engineers, rebuilding the information hierarchy around spatial grouping and dynamic contrast hierarchy. We crafted a custom dark mode palette optimized for multi-monitor command rooms.
+          </p>
+          <p>
+            <strong>The Result:</strong> Decision latencies decreased by 48% across enterprise pilot teams, and Pulse successfully completed their Series B funding round on the strength of the platform experience.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Next Project Link -->
+    <a href="project-3.html" class="next-project container" data-transition>
+      <div class="next-project__label">Next Case Study</div>
+      <h2 class="next-project__title">Atelier &rarr;</h2>
+    </a>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__inner">
+        <div>
+          <div class="site-footer__brand-title">Nova.</div>
+          <p class="site-footer__brand-tagline">
+            Independent creative agency & design laboratory. Shaping culture through brand, digital, and space.
+          </p>
+        </div>
+        <div>
+          <h4 class="site-footer__heading">Navigation</h4>
+          <div class="site-footer__links">
+            <a href="index.html" class="site-footer__link" data-transition>Home</a>
+            <a href="work.html" class="site-footer__link" data-transition>Work</a>
+            <a href="services.html" class="site-footer__link" data-transition>Services</a>
+            <a href="about.html" class="site-footer__link" data-transition>About</a>
+            <a href="contact.html" class="site-footer__link" data-transition>Contact</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="site-footer__heading">Projects</h4>
+          <div class="site-footer__links">
+            <a href="project-1.html" class="site-footer__link" data-transition>Lumière</a>
+            <a href="project-2.html" class="site-footer__link" data-transition>Pulse</a>
+            <a href="project-3.html" class="site-footer__link" data-transition>Atelier</a>
+            <a href="project-4.html" class="site-footer__link" data-transition>Forma</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="site-footer__heading">Connect</h4>
+          <div class="site-footer__links">
+            <a href="mailto:hello@nova.studio" class="site-footer__link">hello@nova.studio</a>
+            <a href="https://instagram.com" target="_blank" rel="noopener" class="site-footer__link">Instagram</a>
+            <a href="https://twitter.com" target="_blank" rel="noopener" class="site-footer__link">Twitter / X</a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener" class="site-footer__link">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <span>&copy; 2026 Nova Creative Agency. All rights reserved.</span>
+        <span>Designed with precision & craftsmanship.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/vendor/gsap.min.js"></script>
+  <script src="js/vendor/ScrollTrigger.min.js"></script>
+  <script src="js/vendor/lenis.min.js"></script>
+  <script type="module">
+    import { initPage } from './js/main.js';
+    import { initScrollAnimations } from './js/scroll-animations.js';
+    import { init as initTransition } from './js/transitions/random-grid.js';
+
+    initPage();
+    initScrollAnimations();
+    initTransition(document.getElementById('stage'));
+  </script>
+</body>
+</html>

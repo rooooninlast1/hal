@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact & Inquiries — Nova Creative Agency</title>
+  <meta name="description" content="Get in touch with Nova Creative Agency. Start a conversation about your brand, digital product, or spatial project.">
+  
+  <!-- CSS Design System -->
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/typography.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/light-theme.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- Page Transition Overlay -->
+  <div class="page-transition">
+    <div class="page-transition__panel"></div>
+  </div>
+
+  <!-- Site Navigation -->
+  <header class="site-nav">
+    <div class="container site-nav__inner">
+      <a href="index.html" class="site-nav__logo" data-transition>Nova.</a>
+      <nav class="site-nav__links">
+        <a href="work.html" class="site-nav__link" data-transition>Work</a>
+        <a href="services.html" class="site-nav__link" data-transition>Services</a>
+        <a href="about.html" class="site-nav__link" data-transition>About</a>
+        <a href="contact.html" class="site-nav__link is-active" data-transition>Contact</a>
+      </nav>
+      <button class="site-nav__hamburger" aria-label="Toggle Navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu">
+    <nav class="mobile-menu__links">
+      <a href="index.html" class="mobile-menu__link" data-transition>Home</a>
+      <a href="work.html" class="mobile-menu__link" data-transition>Work</a>
+      <a href="services.html" class="mobile-menu__link" data-transition>Services</a>
+      <a href="about.html" class="mobile-menu__link" data-transition>About</a>
+      <a href="contact.html" class="mobile-menu__link is-active" data-transition>Contact</a>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero hero--half container">
+      <div class="hero__content anim-fade-up">
+        <span class="text-label">Contact & Inquiries</span>
+        <h1 class="text-display" style="margin-top: 1rem;">Let’s talk.</h1>
+        <p class="text-body-lg hero__subtitle">
+          We welcome inquiries for new commissions, speaking engagements, and strategic partnerships. Share your vision and we will respond within 48 hours.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact Split Section -->
+    <section class="section container">
+      <div class="split split--start">
+        <!-- Left: Form -->
+        <div class="anim-fade-up">
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name" class="form-label">Your Name *</label>
+              <input type="text" id="name" name="name" class="form-input" placeholder="e.g. Sarah Jenkins" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email" class="form-label">Email Address *</label>
+              <input type="email" id="email" name="email" class="form-input" placeholder="e.g. sarah@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="subject" class="form-label">Service Interest</label>
+              <input type="text" id="subject" name="subject" class="form-input" placeholder="e.g. Brand Identity & Digital Platform">
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label">Project Details &amp; Objectives *</label>
+              <textarea id="message" name="message" class="form-textarea" placeholder="Tell us about your brand, timeline, and goals..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--filled" style="width: 100%; margin-top: 1rem;">Send Message &rarr;</button>
+          </form>
+
+          <!-- Success State Message -->
+          <div class="form-success">
+            <h3 class="form-success__title">Message Received</h3>
+            <p class="form-success__text">
+              Thank you for reaching out. A partner from our studio will review your project brief and follow up shortly.
+            </p>
+          </div>
+        </div>
+
+        <!-- Right: Studio Details -->
+        <div class="anim-fade-up" style="display: flex; flex-direction: column; gap: var(--space-lg);">
+          <div>
+            <span class="text-label">Direct Communication</span>
+            <div style="margin-top: 0.75rem; display: flex; flex-direction: column; gap: 0.5rem;">
+              <a href="mailto:hello@nova.studio" style="font-size: 1.25rem; font-family: var(--font-serif); font-weight: 600;">hello@nova.studio</a>
+              <span class="text-muted text-body-sm">+81 (0)3 5412 8890</span>
+            </div>
+          </div>
+
+          <div>
+            <span class="text-label">Studio Locations</span>
+            <div style="margin-top: 0.75rem; display: flex; flex-direction: column; gap: 1.25rem;">
+              <div>
+                <h4 style="font-family: var(--font-sans); font-size: 1rem; font-weight: 600; margin-bottom: 0.2rem;">Tokyo Studio</h4>
+                <p class="text-muted text-body-sm">
+                  5-7-22 Minami-Aoyama, Minato-ku<br>
+                  Tokyo 107-0062, Japan
+                </p>
+              </div>
+              <div>
+                <h4 style="font-family: var(--font-sans); font-size: 1rem; font-weight: 600; margin-bottom: 0.2rem;">London Studio</h4>
+                <p class="text-muted text-body-sm">
+                  14 Redchurch Street, Shoreditch<br>
+                  London E2 7DD, United Kingdom
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <span class="text-label">Follow & Connect</span>
+            <div style="margin-top: 0.75rem; display: flex; flex-direction: column; gap: 0.35rem;">
+              <a href="https://instagram.com" target="_blank" rel="noopener" class="site-footer__link">Instagram (@novastudio) &rarr;</a>
+              <a href="https://twitter.com" target="_blank" rel="noopener" class="site-footer__link">Twitter / X (@nova_agency) &rarr;</a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener" class="site-footer__link">LinkedIn (Nova Creative Agency) &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__inner">
+        <div>
+          <div class="site-footer__brand-title">Nova.</div>
+          <p class="site-footer__brand-tagline">
+            Independent creative agency & design laboratory. Shaping culture through brand, digital, and space.
+          </p>
+        </div>
+        <div>
+          <h4 class="site-footer__heading">Navigation</h4>
+          <div class="site-footer__links">
+            <a href="index.html" class="site-footer__link" data-transition>Home</a>
+            <a href="work.html" class="site-footer__link" data-transition>Work</a>
+            <a href="services.html" class="site-footer__link" data-transition>Services</a>
+            <a href="about.html" class="site-footer__link" data-transition>About</a>
+            <a href="contact.html" class="site-footer__link" data-transition>Contact</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="site-footer__heading">Projects</h4>
+          <div class="site-footer__links">
+            <a href="project-1.html" class="site-footer__link" data-transition>Lumière</a>
+            <a href="project-2.html" class="site-footer__link" data-transition>Pulse</a>
+            <a href="project-3.html" class="site-footer__link" data-transition>Atelier</a>
+            <a href="project-4.html" class="site-footer__link" data-transition>Forma</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="site-footer__heading">Connect</h4>
+          <div class="site-footer__links">
+            <a href="mailto:hello@nova.studio" class="site-footer__link">hello@nova.studio</a>
+            <a href="https://instagram.com" target="_blank" rel="noopener" class="site-footer__link">Instagram</a>
+            <a href="https://twitter.com" target="_blank" rel="noopener" class="site-footer__link">Twitter / X</a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener" class="site-footer__link">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <span>&copy; 2026 Nova Creative Agency. All rights reserved.</span>
+        <span>Designed with precision & craftsmanship.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/vendor/gsap.min.js"></script>
+  <script src="js/vendor/ScrollTrigger.min.js"></script>
+  <script src="js/vendor/lenis.min.js"></script>
+  <script type="module">
+    import { initPage } from './js/main.js';
+    import { initScrollAnimations } from './js/scroll-animations.js';
+    import { initContactForm } from './js/contact-form.js';
+
+    initPage();
+    initScrollAnimations();
+    initContactForm();
+  </script>
+</body>
+</html>
